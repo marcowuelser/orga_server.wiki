@@ -1,4 +1,6 @@
-The ORGA API is a RESTful API. It is used as backend for the ORGA Web Client and other future applications working with the ORGA server.
+The ORGA API is a RESTful API. It is used as back-end for the ORGA Web Client and other future applications working with the ORGA server.
+
+This documentation defines the planned version 1.0.0 of the API. This is currently under development. Not all endpoints are already yet.
 
 # Endpoints
 
